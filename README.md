@@ -28,7 +28,7 @@ The system consumes a **fine-tuned YOLOv8 checkpoint** (trained offline, not ret
 
 ## Demo
 
-> 📹 **Demo video:** _[Add your Google Drive / video link here]_
+> 📹 **Demo video:** _[https://drive.google.com/file/d/1IW0-0s454ZbfSFTjxPrpjAdNTyhRUFAl/view?usp=sharing]_
 
 
 ---
@@ -218,7 +218,7 @@ The YOLOv8 checkpoint itself was fine-tuned **offline**, outside the running app
 **1. Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/MohamedElmansy2/PPE_System.git
 cd ppe_system
 ```
 
