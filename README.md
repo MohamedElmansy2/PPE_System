@@ -6,6 +6,29 @@ The system consumes a **fine-tuned YOLOv8 checkpoint** (trained offline, not ret
 
 ---
 
+## At a glance
+
+A Streamlit dashboard that watches a live or recorded site feed, detects helmets and vests with a fine-tuned YOLOv8 model, tracks each worker with a stable ID, flags violations inside configurable danger zones, and writes every event to a searchable audit log with analytics and export.
+
+## Results
+
+Validated on the held-out split of the public PPE dataset used for fine-tuning (406 images, 3,095 instances):
+
+| Metric | Value |
+| --- | --- |
+| Precision | 0.915 |
+| Recall | 0.871 |
+| mAP50 | 0.921 |
+| mAP50-95 | 0.610 |
+
+Per class, mAP50 / mAP50-95: person 0.949 / 0.689, vest 0.949 / 0.698, helmet 0.926 / 0.594, no_vest 0.897 / 0.534, no_helmet 0.886 / 0.535.
+
+Inference speed: 11.3 ms per image on a Tesla T4, plus 1.5 ms preprocess and 2.3 ms postprocess. That is the detector on its own; the dashboard adds tracking, rule evaluation and rendering on top.
+
+The figures come from the validation run saved in `notebooks/ppe-yolo-finetuning.ipynb` (yolov8s base, 50 epochs).
+
+---
+
 ## Features
 
 - **Real-time PPE detection** for helmet and safety vest presence/absence using a fine-tuned YOLOv8 model.
